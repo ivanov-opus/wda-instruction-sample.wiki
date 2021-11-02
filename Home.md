@@ -58,6 +58,7 @@
     5.  Set up according to the Apple Developer Account.
     6.  Select `Build Settings`
     7.  Change the Product Bundle Identifier according to your preferences.
+    8. 
 3. Build a `.xctestrun` file
    1. Run this command in terminal to build a xctestrun file for real devices:
       > xcodebuild \\<br>
@@ -77,7 +78,10 @@
       > build-for-testing
 4. Save the contents of this folder in a different folder. Contents are `.xctestrun` and `Debug-iphoneos` folder. They are needed to run the WebDriverAgent.
     > ~/Library/Developer/Xcode/DerivedData/WebDriverAgent-gingmlxdcdrzslgvrqvfpkimpowl/Build/Products/ 
-5. Set up monoAITester's iOS settings.
+
+<a name="testing">
+
+## Set up monoAITester's iOS settings.
    1. Set `.xctestrun` folder.
    2. Set Xcode's folder.
 
