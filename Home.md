@@ -14,6 +14,8 @@
 2. Node.js (WebDriverAgent's requirement)
 3. Apple Developer Account (only to build the `.xctestrun` file)
 
+<a name="required">
+
 ## **Required software** <br>
 
 * Xcode (>= 10.1. Different Xcode versions support different iOS versions)
@@ -21,6 +23,8 @@
     > `$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 * Appium's fork of WebDriverAgent 
     > https://github.com/appium/WebDriverAgent
+
+<a name="tested">
 
 ## **Tested configurations:**
 
@@ -37,23 +41,24 @@
 
 ### Configuration 2
 
-## **Procedure**
+<a name="build">
 
-1. Set up WebDriverAgent settings in Xcode
-    1. Open `WebDriverAgent.xcodeproject` in Xcode
-    2. Select `WebDriverAgentRunner` from the Target list.
-    3. legacy build system
-    4. developer.apple.com
-    5. registration
-    6. new profile
-    7. provisioning profile
-    8. TODO s kartinkami. No chtobi i bez kartinki mojno bilo ponyat'
-    9. 
-    10. Select `Signing & Capabilities`
-    11. Set up according to the Apple Developer Account.
-    12. Select `Build Settings`
-    13. Change the Product Bundle Identifier according to your preferences.
-2. Build a `.xctestrun` file
+## **Build preparation**
+
+1. Create a provisioning profile
+   1. Log in to https://developer.apple.com.
+   2. Register the testing devices at https://developer.apple.com/account/resources/devices/list.
+   3. Create an app identifier at https://developer.apple.com/account/resources/identifiers/list.
+   4. Create and download a provisioning profile at https://developer.apple.com/account/resources/profiles/list.
+2. Set up WebDriverAgent settings in Xcode
+    1. Open `WebDriverAgent.xcodeproject` in Xcode.
+    2. File > Project Settings > Build System: Legacy Build System
+    3. Select `WebDriverAgentRunner` from the Target list.
+    4.  Select `Signing & Capabilities`
+    5.  Set up according to the Apple Developer Account.
+    6.  Select `Build Settings`
+    7.  Change the Product Bundle Identifier according to your preferences.
+3. Build a `.xctestrun` file
    1. Run this command in terminal to build a xctestrun file for real devices:
       > xcodebuild \\<br>
       > -project `/Path-to-WebDriverAgent/WebDriverAgent.xcodeproj` \\<br>
@@ -70,9 +75,9 @@
       > -allowProvisioningUpdates \\<br>
       > -allowProvisioningDeviceRegistration \\<br>
       > build-for-testing
-3. Save the contents of this folder in a different folder. Contents are `.xctestrun` and `Debug-iphoneos` folder. They are needed to run the WebDriverAgent.
+4. Save the contents of this folder in a different folder. Contents are `.xctestrun` and `Debug-iphoneos` folder. They are needed to run the WebDriverAgent.
     > ~/Library/Developer/Xcode/DerivedData/WebDriverAgent-gingmlxdcdrzslgvrqvfpkimpowl/Build/Products/ 
-4. Set up monoAITester's iOS settings.
+5. Set up monoAITester's iOS settings.
    1. Set `.xctestrun` folder.
    2. Set Xcode's folder.
 
