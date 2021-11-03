@@ -117,9 +117,9 @@
 ## Set up monoAITester's iOS settings.
 1. Start monoAITester
 2. Open iOS settings.
-[[images/xctestrun-1.png]]
+[[images/monoai-1.png]]
 3. Set `.xctestrun` folders for simulator and real device.
-[[images/xctestrun-2.png]]
+[[images/monoai-2.png]]
 4. Set Xcode's folder (optional).
 
 ## **Other**
