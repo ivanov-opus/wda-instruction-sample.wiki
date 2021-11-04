@@ -1,5 +1,3 @@
-## **Build preparation**
-
 ### Create a provisioning profile
 
  1. Log in to https://developer.apple.com.
