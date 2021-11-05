@@ -2,11 +2,11 @@
 
 1. Log in to https://developer.apple.com.
 2. Register the testing devices at https://developer.apple.com/account/resources/devices/list.
-<img src="images/device-1.png" width="500">
-<img src="images/device-2.png" width="500">
+<img align="center" src="images/device-1.png" width="500">
+<img align="center" src="images/device-2.png" width="500">
 
 3. Create an app identifier at https://developer.apple.com/account/resources/identifiers/list.
-<img src="images/identifier-1.png" width="500">
+<img align="center" src="images/identifier-1.png" width="500">
 <img src="images/identifier-2.png" width="500">
 <img src="images/identifier-3.png" width="500">
 <img src="images/identifier-4.png" width="500">
