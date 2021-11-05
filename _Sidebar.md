@@ -1,5 +1,5 @@
 * [WDA connection instruction](https://github.com/ivanov-opus/wda-instruction-sample/wiki)
-  * [Build preparation](https://github.com/ivanov-opus/wda-instruction-sample/wiki/Build-preparation)
+  * [Build preparation](Build-preparation)
   * [xctestrun file preparation](xctestrun-file-preparation)
-  * [monoAITester's iOS settings set up](https://github.com/ivanov-opus/wda-instruction-sample/wiki/monoAITester's-iOS-settings-set-up)
-  * [Other](https://github.com/ivanov-opus/wda-instruction-sample/wiki/Other)
+  * [monoAITester's iOS settings set up](monoAITester's-iOS-settings-set-up)
+  * [Other](Other)
