@@ -12,7 +12,7 @@
 6. AppiumのWebDriverAgent 
     > https://github.com/appium/WebDriverAgent
 
-### テスト環境
+### テスト環境：
 1. MacOSデバイス
 2. Apple Developer Program Membership（ビルドした方と同じグループ）
 3. Xcode (>= 10.1. Xcodeバージョンによって対応するiOSバージョンが異なる)
@@ -21,7 +21,7 @@
 ※　iProxyを起動するために使用される
     > `$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 5. ビルドされたWebDriverAgent<br>
-[xctestrun-file-preparation](xctestrun-file-preparation)
+[WebDriverAgentをビルドする](WebDriverAgentをビルドする)
 
 ## **動作確認済み環境：**
 
