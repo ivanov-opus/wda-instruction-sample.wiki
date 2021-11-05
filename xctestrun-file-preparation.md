@@ -2,7 +2,7 @@
 
 1. Open `WebDriverAgent.xcodeproject` in Xcode.
 2. `File` > `Project` `Settings` > `Build System`: `Legacy Build System`
-<p align="center"><img src="images/xcode-legacy-1.png" width="500"></p>
+<p align="center"><img src="images/xcode-legacy-1.png" height="400"></p>
 <p align="center"><img src="images/xcode-legacy-2.png" width="500"></p>
 
 3. Select `WebDriverAgentRunner` from the Target list.
