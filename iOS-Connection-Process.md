@@ -10,7 +10,7 @@ MonoAITesterのiOSデバイスの接続とリモートコントロール機能�
 
 MonoAITesterでWebDriverAgentを使用するためにWebDriverAgentをダウンロードしてビルドし、ビルドされたファイルをMonoAITesterの実行ファイルと一緒に配置する必要ある
 
-<p align="center"><img src="images/monoai_wda_use_process.png"></p>
+<a href="images//monoai_wda_use_process.png">[[images/monoai_wda_use_process.png]]</a>
 
 ## 要件
 
