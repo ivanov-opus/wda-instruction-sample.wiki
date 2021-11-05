@@ -1,4 +1,4 @@
 # MonoAITester Wiki
 
 ##### Table of Contents
-[iOS接続処理](iOS-Connection-Process)
+[iOSデバイス接続処理](iOSデバイス接続処理)

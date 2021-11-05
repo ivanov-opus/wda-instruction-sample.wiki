@@ -20,7 +20,7 @@ https://github.com/appium/WebDriverAgent/releases
 5. `Product Bundle Identifier`にApple Developerページで作成したアプリのidentifierを設定する
 <p align="center"><img src="images/xcode-bundle-2.png" width="500"></p>
 
-参照：[Build-preparation](Build-preparation)
+参照：[Provisioning-Profileを作成する](Provisioning-Profileを作成する)
 
 6. `Signing & Capabilities`を設定する
 7. `Automatically manage signing`のチェックを外す

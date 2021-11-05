@@ -6,6 +6,6 @@
 ※ Simulatorと実際のデバイス用にそれぞれ
 <p align="center"><img src="images/monoai-2.png" width="500"></p>
 
-参照：[xctestrun-file-preparation](xctestrun-file-preparation)
+参照：[WebDriverAgentをビルドする](WebDriverAgentをビルドする)
 
 4. Xcodeのフォルダーパスを設定する（任意）

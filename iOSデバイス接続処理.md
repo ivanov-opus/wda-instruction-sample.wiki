@@ -14,17 +14,17 @@ MonoAITesterでWebDriverAgentを使用するためにWebDriverAgentをダウン�
 
 ## 要件
 
-iOSデバイスに接続処理の要件と動作環境について
-[iOSのWebDriverAgent接続処理の要件](Prerequisites)
+iOSデバイスに接続処理の要件と動作環境について<br>
+[iOSのWebDriverAgent接続処理の要件](iOSのWebDriverAgent接続処理の要件)
 
 ## ビルド手順
 
-1. Provisioning Profileを作成する
-[Build-preparation](Build-preparation)
-2. WebDriverAgentをビルド
-[xctestrun-file-preparation](xctestrun-file-preparation)
+1. Provisioning Profileを作成する<br>
+[Provisioning-Profileを作成する](Provisioning-Profileを作成する)
+2. WebDriverAgentをビルド<br>
+[WebDriverAgentをビルドする](WebDriverAgentをビルドする)
 
 ## MonoAITesterの設定
 
-1. MonoAITesterの設定
-[monoAITester's-iOS-settings-set-up](monoAITester's-iOS-settings-set-up)
+1. MonoAITesterの設定<br>
+[MonoAITesterのiOSを設定する](MonoAITesterのiOSを設定する)
