@@ -1,6 +1,6 @@
 # MonoAITester Wiki
 
 ##### Table of Contents
-[iOS Connection Process](ios_connection_process)
+[iOS Connection Process](iOS-Connection-Process)
 <a name="headers"/>
 ## Headers
