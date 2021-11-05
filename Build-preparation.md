@@ -1,8 +1,8 @@
 ### Create a provisioning profile
-
+<img src="https://user-images.githubusercontent.com/16319829/81180309-2b51f000-8fee-11ea-8a78-ddfe8c3412a7.png" width=50% height=50%>
 1. Log in to https://developer.apple.com.
 2. Register the testing devices at https://developer.apple.com/account/resources/devices/list.
-<a href="images//device-1.png" width=100>[[images/device-1.png]]</a>
+<a href="images//device-1.png" <img src="images/device-1.png" width="150" height="280"></a>
 [[images/device-2.png]]
 3. Create an app identifier at https://developer.apple.com/account/resources/identifiers/list.
 <a href="images//identifier-1.png">[[images/identifier-1.png]]</a>
