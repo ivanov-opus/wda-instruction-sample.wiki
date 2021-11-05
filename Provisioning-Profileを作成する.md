@@ -1,5 +1,3 @@
-### Provisioning Profileを作成する
-
 1. Appleのデベロッパーページにログイン
 https://developer.apple.com.
 2. テスト用のデバイスを登録
