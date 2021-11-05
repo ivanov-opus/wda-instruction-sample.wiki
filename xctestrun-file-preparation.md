@@ -51,19 +51,25 @@ https://github.com/appium/WebDriverAgent/releases
       > -allowProvisioningDeviceRegistration \\<br>
       > build-for-testing
 3. Xcodeの`Project Navigator`画面の`Product`フォルダーにある`WebDriverAgentLib.framework`に右クリック
-4. `Show in Finder`を選択する
+4. `Show in Finder`を選択する</br>
 ※ ビルドフォルダーをFinderで開く
 <p align="center"><img src="images/xctestrun-1.png" width="500"></p>
 
-5. 親フォルダーに移動 (`cmd + up`).
-6. フォルダーの中身をMonoAITesterのioswdarunner/binフォルダーに移動する
+1. 親フォルダーに移動 (`cmd + up`).
+2. フォルダーの中身をMonoAITesterのioswdarunner/binフォルダーに移動する</br>
 ※ フォルダーの中に`.xctestrun`ファイルと`Debug-iphoneos`フォルダーがあるはず。デバイス上にWebDriverAgentを起動するために必要なファイルです
    1. ビルドフォルダに手動でアクセスすることもできる:
         > ~/Library/Developer/Xcode/DerivedData/WebDriverAgent.../Build/Products/ 
 
 #### Simulator用のビルド
+1. Schemeに`WebDriverAgentRunner`を選択し、ターゲットとして`iOS Simulators`の一つを選択する
+<p align="center"><img src="images/xcode-buildintegrated.png" width="500"></p>
+<p align="center"><img src="images/xctestrun-2.png" width="500"></p>
 
-1. Run this command in terminal to build a xctestrun file for simulator:
+2. `Product` > `Build For` > `Testing`を選択する
+<p align="center"><img src="images/xcode-build.png" width="500"></p>
+
+   * 上記の操作をコマンドラインでも実行できる:
       > xcodebuild \\<br>
       > -project `/Path-to-WebDriverAgent/WebDriverAgent.xcodeproj` \\<br>
       > -scheme WebDriverAgentRunner \\<br>
@@ -71,11 +77,13 @@ https://github.com/appium/WebDriverAgent/releases
       > -allowProvisioningUpdates \\<br>
       > -allowProvisioningDeviceRegistration \\<br>
       > build-for-testing
-2. In Xcode open the `Product` folder and right click on the `WebDriverAgentLib.framework`
-3. Select `Show in Finder`. This will open the contents of the folder inside of the build folder.
+3. Xcodeの`Project Navigator`画面の`Product`フォルダーにある`WebDriverAgentLib.framework`に右クリック
+4. `Show in Finder`を選択する</br>
+※ ビルドフォルダーをFinderで開く
 <p align="center"><img src="images/xctestrun-1.png" width="500"></p>
 
-4. Navigate upward of this folder (cmd + up).
-5. Save the contents of build folder in your preferred location. Contents are `.xctestrun` and `Debug-iphonesimulator` folder. They are needed to run the WebDriverAgent.
-   1. You can also access the build folder manually:
+5. 親フォルダーに移動 (`cmd + up`).
+6. フォルダーの中身をMonoAITesterのioswdarunner/binフォルダーに移動する</br>
+※ フォルダーの中に`.xctestrun`ファイルと`Debug-iphonesimulator`フォルダーがあるはず。Simulator上にWebDriverAgentを起動するために必要なファイルです
+   1. ビルドフォルダに手動でアクセスすることもできる:
         > ~/Library/Developer/Xcode/DerivedData/WebDriverAgent.../Build/Products/
