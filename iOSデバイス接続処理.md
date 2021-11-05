@@ -2,7 +2,7 @@
 
 ## 概要
 
-MonoAITesterのiOSデバイスの接続とリモートコントロール機能にWebDriverAgentという[WebDriverサーバー](https://w3c.github.io/webdriver/webdriver-spec.html)のiOS用の実装が使用される。
+MonoAITesterのiOSデバイスの接続とリモートコントロール機能にWebDriverAgentという[WebDriverサーバー](https://w3c.github.io/webdriver/webdriver-spec.html)のiOS用の実装が使用される。<br>
 ※　現在、Appiumの実装が使用されている：
 > https://github.com/appium/WebDriverAgent
 
