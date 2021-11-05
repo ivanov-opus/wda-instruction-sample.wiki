@@ -1,45 +1,30 @@
-# iOS WebDriverAgent connection prerequisites
+# MonoAITesterのiOSデバイスに接続処理
 
-## **Main prerequisites**
+## 概要
 
-1. MacOS device
-2. Node.js (WebDriverAgent's requirement)
-3. Apple Developer Program Membership
+MonoAITesterのiOSデバイスの接続とリモートコントロール機能にWebDriverAgentという[WebDriverサーバー](https://w3c.github.io/webdriver/webdriver-spec.html)のiOS用の実装が使用される。
+※　現在、Appiumの実装が使用されている：
+> https://github.com/appium/WebDriverAgent
 
-## **Required software** <br>
+<p align="center"><img src="images/MonoAI_WDA_Connection.png"></p>
 
-* Xcode (>= 10.1. Different Xcode versions support different iOS versions)
-* Homebrew 
-    > `$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-* Appium's fork of WebDriverAgent 
-    > https://github.com/appium/WebDriverAgent
+MonoAITesterでWebDriverAgentを使用するためにWebDriverAgentをダウンロードしてビルドし、ビルドされたファイルをMonoAITesterの実行ファイルと一緒に配置する必要ある
 
-## **Tested configurations:**
+<p align="center"><img src="images/monoai_wda_use_process.png"></p>
 
-### Configuration 1
-* MacBookPro 13-inch 2017
-  * MacOS Big Sur 11.5.2
-  * 2.3GHz 2-core Intel Core i5
-  * 8 GB RAM
-* iPhone 8 iOS 14.6
-* Node.js v16.8.0
-* WebDriverAgent commit 3a4e847
-* Xcode 12.5.1
-* Xcode 10.1
+## 要件
 
-### Configuration 2
-* Mac mini (2018)
-  * MacOS Big Sur 11.4
-  * 3GHz 6-Core Intel Core i5
-  * 32 GB RAM
-* WebDriverAgent commit 2a21649
-* Xcode 12.5.1
+iOSデバイスに接続処理の要件と動作環境について
+[iOSのWebDriverAgent接続処理の要件](Prerequisites)
 
-### Configuration 3
-* MacBookPro 15-inch Mid 2015
-  * MacOS Monterey 12.0.1
-  * 2.2GHz 4-core Intel Core i7
-  * 16 GB RAM
-* iPhone 13 mini iOS 15.1
-* WebDriverAgent commit 2a21649
-* Xcode 13.1
+## ビルド手順
+
+1. Provisioning Profileを作成する
+[Build-preparation](Build-preparation)
+2. WebDriverAgentをビルド
+[xctestrun-file-preparation](xctestrun-file-preparation)
+
+## MonoAITesterの設定
+
+1. MonoAITesterの設定
+[monoAITester's-iOS-settings-set-up](monoAITester's-iOS-settings-set-up)
