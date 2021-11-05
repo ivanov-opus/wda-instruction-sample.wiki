@@ -19,4 +19,3 @@
 <img src="images/provisioning-4.png" width="500">
 <img src="images/provisioning-5.png" width="500">
 <img src="images/provisioning-6.png" width="500">
-<img src="images/provisioning-7.png" width="500">
