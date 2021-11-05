@@ -12,7 +12,7 @@
 <p align="center"><img src="images/identifier-4.png" width="500"></p>
 <p align="center"><img src="images/identifier-5.png" width="500"></p>
 
-1. Create and download a provisioning profile at https://developer.apple.com/account/resources/profiles/list.
+4. Create and download a provisioning profile at https://developer.apple.com/account/resources/profiles/list.
 <p align="center"><img src="images/provisioning-1.png" width="500"></p>
 <p align="center"><img src="images/provisioning-2.png" width="500"></p>
 <p align="center"><img src="images/provisioning-3.png" width="500"></p>
