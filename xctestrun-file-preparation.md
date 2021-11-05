@@ -8,6 +8,7 @@
 4. Select `Build Settings`
 5. Change the `Product Bundle Identifier` according to your app identifier.
 <a href="images//xcode-bundle.png">[[images/xcode-bundle.png]]</a>
+<a href="images//xcode-bundle-2.png">[[images/xcode-bundle-2.png]]</a>
 6. Select `Signing & Capabilities`
 7. Uncheck the `Automatically manage signing` button
 8. Click on `Provisioning profile` and select `Download profile...`
@@ -22,6 +23,7 @@
 
 1. Select `WebDriverAgentRunner` scheme and `Any iOS Device (arm64, armv7)` build target.
 <a href="images//xcode-buildtarget.png">[[images/xcode-buildtarget.png]]</a>
+<a href="images//xcode-buildintegrated.png">[[images/xcode-buildintegrated.png]]</a>
 2. Select `Product` > `Build For` > `Testing`.
 <a href="images//xcode-build.png">[[images/xcode-build.png]]</a>
    * Alternatively run this command in terminal to build a xctestrun file for real devices:
