@@ -1,4 +1,4 @@
-* [WDA connection instruction](https://github.com/ivanov-opus/wda-instruction-sample/wiki)
+* [WDA connection instruction](Home)
   * [Build preparation](Build-preparation)
   * [xctestrun file preparation](xctestrun-file-preparation)
   * [monoAITester's iOS settings set up](monoAITester's-iOS-settings-set-up)
