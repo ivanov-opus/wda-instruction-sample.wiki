@@ -3,4 +3,4 @@
     * [Build preparation](Build-preparation)
     * [xctestrun file preparation](xctestrun-file-preparation)
     * [monoAITester's iOS settings set up](monoAITester's-iOS-settings-set-up)
-    * [Other](Other)
+    * [Other](その他)
