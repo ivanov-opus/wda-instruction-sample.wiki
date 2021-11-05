@@ -15,10 +15,10 @@
 ### テスト環境：
 1. MacOSデバイス
 2. Apple Developer Program Membership（ビルドした方と同じグループ）
-3. Xcode (>= 10.1. Xcodeバージョンによって対応するiOSバージョンが異なる)
-※　MonoAITesterの接続処理がXcodeのCLI版をWebDriverAgentを起動するために使用する
-4. Homebrew
-※　iProxyを起動するために使用される
+3. Xcode (>= 10.1. Xcodeバージョンによって対応するiOSバージョンが異なる)<br>
+※ MonoAITesterの接続処理がXcodeのCLI版をWebDriverAgentを起動するために使用する
+4. Homebrew<br>
+※ iProxyを起動するために使用される
     > `$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 5. ビルドされたWebDriverAgent<br>
 [WebDriverAgentをビルドする](WebDriverAgentをビルドする)
