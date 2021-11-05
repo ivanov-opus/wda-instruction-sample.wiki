@@ -1,7 +1,7 @@
 ### WebDriverAgentをダウンロード
-1. 以下のリポジトリをCloneする
-https://github.com/appium/WebDriverAgent
-または、リリースページからダウンロードする
+1. 以下のリポジトリをCloneする<br>
+https://github.com/appium/WebDriverAgent<br>
+または、リリースページからダウンロードする<br>
 https://github.com/appium/WebDriverAgent/releases
 
 ### WebDriverAgentのXcodeプロジェクトをセットアップする
