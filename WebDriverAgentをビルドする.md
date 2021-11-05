@@ -56,7 +56,7 @@ https://github.com/appium/WebDriverAgent/releases
 <p align="center"><img src="images/xctestrun-1.png" width="500"></p>
 
 1. 親フォルダーに移動 (`cmd + up`).
-2. フォルダーの中身をMonoAITesterのioswdarunner/binフォルダーに移動する</br>
+2. フォルダーの中身をMonoAITesterのioswdarunner/bin/iphoneosフォルダーに移動する</br>
 ※ フォルダーの中に`.xctestrun`ファイルと`Debug-iphoneos`フォルダーがあるはず。デバイス上にWebDriverAgentを起動するために必要なファイルです
    1. ビルドフォルダに手動でアクセスすることもできる:
         > ~/Library/Developer/Xcode/DerivedData/WebDriverAgent.../Build/Products/ 
@@ -83,7 +83,7 @@ https://github.com/appium/WebDriverAgent/releases
 <p align="center"><img src="images/xctestrun-1.png" width="500"></p>
 
 5. 親フォルダーに移動 (`cmd + up`).
-6. フォルダーの中身をMonoAITesterのioswdarunner/binフォルダーに移動する</br>
+6. フォルダーの中身をMonoAITesterのioswdarunner/bin/iphonesimulatorフォルダーに移動する</br>
 ※ フォルダーの中に`.xctestrun`ファイルと`Debug-iphonesimulator`フォルダーがあるはず。Simulator上にWebDriverAgentを起動するために必要なファイルです
    1. ビルドフォルダに手動でアクセスすることもできる:
         > ~/Library/Developer/Xcode/DerivedData/WebDriverAgent.../Build/Products/
