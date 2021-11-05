@@ -21,6 +21,7 @@
 #### Real device
 
 1. Select `WebDriverAgentRunner` scheme and `Any iOS Device (arm64, armv7)` build target.
+<a href="images//xcode-buildtarget.png">[[images/xcode-buildtarget.png]]</a>
 2. Select `Product` > `Build For` > `Testing`.
 <a href="images//xcode-build.png">[[images/xcode-build.png]]</a>
    * Alternatively run this command in terminal to build a xctestrun file for real devices:
