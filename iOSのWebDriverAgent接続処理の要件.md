@@ -20,7 +20,7 @@
 4. Homebrew
 ※　iProxyを起動するために使用される
     > `$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-5. ビルドされたWebDriverAgent
+5. ビルドされたWebDriverAgent<br>
 [xctestrun-file-preparation](xctestrun-file-preparation)
 
 ## **動作確認済み環境：**
