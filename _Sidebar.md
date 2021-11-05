@@ -1,4 +1,4 @@
-* [WDA connection instruction](Home)
+* [iOS Connection Process](iOS-Connection-Process)
   * [Build preparation](Build-preparation)
   * [xctestrun file preparation](xctestrun-file-preparation)
   * [monoAITester's iOS settings set up](monoAITester's-iOS-settings-set-up)
