@@ -7,7 +7,7 @@
 
 3. Create an app identifier at https://developer.apple.com/account/resources/identifiers/list.
 <img align="center" src="images/identifier-1.png" width="500">
-<img src="images/identifier-2.png" width="500">
+<p align="center"><img src="images/identifier-2.png" width="500"></p>
 <img src="images/identifier-3.png" width="500">
 <img src="images/identifier-4.png" width="500">
 <img src="images/identifier-5.png" width="500">
