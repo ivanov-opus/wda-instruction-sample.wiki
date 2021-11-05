@@ -1,5 +1,3 @@
-### MonoAITesterを設定する
-
 1. MonoAITesterを起動する
 2. iOS設定画面を開く
 <p align="center"><img src="images/monoai-1.png" width="500"></p>
